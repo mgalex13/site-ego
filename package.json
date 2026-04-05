@@ -7,10 +7,10 @@
   "homepage": "https://your-site-ego.netlify.app/",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/yourusername/site-ego.git"
+    "url": "git+https://github.com/mgalex13/site-ego.git"
   },
   "bugs": {
-    "url": "https://github.com/yourusername/site-ego/issues"
+    "url": "https://github.com/mgalex13/site-ego/issues"
   },
   "version": "0.0.0",
   "type": "module",
@@ -70,13 +70,13 @@
     "zod": "^4.3.6"
   },
   "devDependencies": {
-    "@eslint/js": "^10.0.1",
+    
     "@types/node": "^25.5.2",
     "@types/react": "^19.2.14",
     "@types/react-dom": "^19.2.3",
     "@vitejs/plugin-react": "^6.0.1",
     "autoprefixer": "^10.4.27",
-    "eslint": "^10.2.0",
+
     "eslint-plugin-react-hooks": "^7.0.1",
     "eslint-plugin-react-refresh": "^0.5.2",
     "globals": "^17.4.0",
