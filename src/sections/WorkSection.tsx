@@ -4,14 +4,14 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { ArrowUpRight } from 'lucide-react';
 
 gsap.registerPlugin(ScrollTrigger);
-
+ 
 const projects = [
   {
     id: 1,
     title: 'Locuință unifamilială P+1',
     category: 'DTAC - PTh / Residential',
     year: '2024',
-    description: 'Casa A, jud. Arad',
+    description: 'jud. Arad',
     image: '/project_a.jpg',
   },
   {
@@ -19,16 +19,16 @@ const projects = [
     title: 'Conversie clădire industrială în hub creativ',
     category: 'DTAC - PTh / Conversie funcțională',
     year: '2026',
-    description: 'Atelier B, jud. Caraș-Severin',
+    description: 'jud. Caraș-Severin',
     image: '/project_b.jpg',
   },
   {
     id: 3,
     title: 'Reabilitare zonă centrală Oraș',
     category: 'DTAC - PTh / Spații Publice',
-    year: '2024',
-    description: 'Vila C, jud. Timiș',
-    image: '/project_d.jpg',
+    year: '2025',
+    description: 'jud. Timiș',
+    image: '/project_c.jpg',
   },
   {
     id: 4,
@@ -42,7 +42,7 @@ const projects = [
     id: 5,
     title: 'Plan Urbanistic General Comuna Petriș',
     category: 'PUG / Comună',
-    year: '2024',
+    year: '2026',
     description: 'jud. Arad',
     image: '/project_f.jpg',
   },

@@ -202,7 +202,7 @@ const ContactSection = () => {
               className="flex items-center gap-3 text-sm text-paper/80 hover:text-paper transition-colors"
             >
               <Mail className="w-4 h-4" />
-              <span>hello@egoarchitecture.ro</span>
+              <span>gogeane@yahoo.com</span>
             </a>
             <a
               href="tel:+40760865500"

@@ -175,7 +175,7 @@ const HeroSection = () => {
       {/* Micro label */}
       <span
         ref={microLabelRef}
-        className="absolute right-[8vw] top-[12vh] z-[4] text-micro text-white/80"
+        className="absolute right-[10vw] top-[12vh] z-[4] text-micro text-white/80"
       >
         PORTFOLIO 2026
       </span>
@@ -196,16 +196,16 @@ const HeroSection = () => {
       {/* Subheadline */}
       <p
         ref={sublineRef}
-        className="absolute left-[14vw] bottom-[14vh] z-[4] text-sm text-white/80 font-light tracking-wide"
+        className="absolute left-[16vw] bottom-[14vh] z-[4] text-sm text-white/80 font-light tracking-wide"
       >
-        Bucharest · Residential · Commercial · Restoration
+        Urbanism · Residential · Commercial · Restoration
       </p>
 
       {/* CTA */}
       <button
         ref={ctaRef}
         onClick={scrollToWork}
-        className="absolute right-[8vw] bottom-[12vh] z-[4] cta-button text-white hover:text-white/80"
+        className="absolute right-[10vw] bottom-[12vh] z-[4] cta-button text-white hover:text-white/80"
       >
         <span>Explore selected work</span>
         <ArrowDown className="w-4 h-4" />
