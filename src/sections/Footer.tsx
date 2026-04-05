@@ -1,7 +1,7 @@
 import { useRef, useLayoutEffect } from 'react';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
-import { Linkedin, Instagram, ArrowUpRight } from 'lucide-react';
+import { Mail, Send, ArrowUpRight } from 'lucide-react';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -122,7 +122,7 @@ const Footer = () => {
               className="w-8 h-8 flex items-center justify-center border border-foreground/20 text-foreground/60 hover:border-forest hover:text-forest transition-colors"
               aria-label="LinkedIn"
             >
-              <Linkedin className="w-4 h-4" />
+              <Mail className="w-4 h-4" />
             </a>
             <a
               href="https://instagram.com"
@@ -131,7 +131,7 @@ const Footer = () => {
               className="w-8 h-8 flex items-center justify-center border border-foreground/20 text-foreground/60 hover:border-forest hover:text-forest transition-colors"
               aria-label="Instagram"
             >
-              <Instagram className="w-4 h-4" />
+              <Send className="w-4 h-4" />
             </a>
           </div>
         </div>
