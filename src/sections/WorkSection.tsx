@@ -8,23 +8,42 @@ gsap.registerPlugin(ScrollTrigger);
 const projects = [
   {
     id: 1,
-    title: 'Casa A',
-    category: 'Residential',
+    title: 'Locuință unifamilială P+1',
+    category: 'DTAC - PTh / Residential',
     year: '2024',
+    description: 'Casa A, jud. Arad',
     image: '/project_a.jpg',
   },
   {
     id: 2,
-    title: 'Atelier B',
-    category: 'Commercial',
-    year: '2023',
+    title: 'Conversie clădire industrială în hub creativ',
+    category: 'DTAC - PTh / Conversie funcțională',
+    year: '2026',
+    description: 'Atelier B, jud. Caraș-Severin',
     image: '/project_b.jpg',
   },
   {
     id: 3,
-    title: 'Vila C',
-    category: 'Restoration',
-    year: '2023',
+    title: 'Reabilitare zonă centrală Oraș',
+    category: 'DTAC - PTh / Spații Publice',
+    year: '2024',
+    description: 'Vila C, jud. Timiș',
+    image: '/project_c.jpg',
+  },
+  {
+    id: 4,
+    title: 'Plan Urbanistic General Oraș Curtici',
+    category: 'PUG / Oraș',
+    year: '2024',
+    description: 'jud. Arad',
+    image: '/project_b_a.jpg',
+  },
+  {
+    id: 5,
+    title: 'Plan Urbanistic General Comuna Petriș',
+    category: 'PUG / Comună',
+    year: '2024',
+    description: 'jud. Arad',
     image: '/project_c.jpg',
   },
 ];
@@ -140,7 +159,7 @@ const WorkSection = () => {
           SELECTED WORK
         </h2>
         <p className="text-base text-foreground/70 max-w-md">
-          Three recent projects across residential and commercial.
+          Our featured projects across residential, commercial, and urban planning.
         </p>
       </div>
 
@@ -170,7 +189,9 @@ const WorkSection = () => {
                   {project.title}
                 </h3>
                 <p className="text-sm text-foreground/60">
-                  {project.category} · {project.year}
+                  {project.category}
+                  {project.description && ` · ${project.description}`}
+                  {project.year && ` · ${project.year}`}
                 </p>
               </div>
               <div className="w-10 h-10 rounded-full border border-foreground/20 flex items-center justify-center transition-all duration-300 group-hover:bg-forest group-hover:border-forest">
