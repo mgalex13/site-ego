@@ -1,6 +1,17 @@
 {
-  "name": "my-app",
+  "name": "site-ego",
   "private": true,
+  "description": "EGO Architecture – Modern React SPA with TypeScript, Vite, Tailwind CSS, Netlify Forms, and pre-built UI components.",
+  "author": "Alexandru Milea <alexandrumilea@mini-alexandru.home>",
+  "license": "MIT",
+  "homepage": "https://your-site-ego.netlify.app/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yourusername/site-ego.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/site-ego/issues"
+  },
   "version": "0.0.0",
   "type": "module",
   "scripts": {
