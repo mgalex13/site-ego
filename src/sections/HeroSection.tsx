@@ -8,7 +8,6 @@ gsap.registerPlugin(ScrollTrigger);
 const HeroSection = () => {
   const sectionRef = useRef<HTMLDivElement>(null);
   const panelRef = useRef<HTMLDivElement>(null);
-  const imageRef = useRef<HTMLImageElement>(null);
   const headlineRef = useRef<HTMLDivElement>(null);
   const sublineRef = useRef<HTMLParagraphElement>(null);
   const microLabelRef = useRef<HTMLSpanElement>(null);
@@ -27,13 +26,6 @@ const HeroSection = () => {
         0
       );
 
-      // Image scale and fade
-      tl.fromTo(
-        imageRef.current,
-        { scale: 1.08, opacity: 0 },
-        { scale: 1, opacity: 1, duration: 0.7 },
-        0.2
-      );
 
       // Headline words stagger
       const words = headlineRef.current?.querySelectorAll('.word');
@@ -66,12 +58,11 @@ const HeroSection = () => {
           trigger: sectionRef.current,
           start: 'top top',
           end: '+=130%',
-          pin: true,
+          // pin: true, // Removed pinning for natural scroll
           scrub: 0.6,
           onLeaveBack: () => {
             // Reset all elements to visible when scrolling back to top
             gsap.set(panelRef.current, { x: 0, opacity: 1 });
-            gsap.set(imageRef.current, { scale: 1, x: 0, opacity: 1 });
             gsap.set(headlineRef.current, { y: 0, opacity: 1 });
             gsap.set([sublineRef.current, microLabelRef.current, ctaRef.current], {
               y: 0,
@@ -94,18 +85,6 @@ const HeroSection = () => {
         0.7
       );
 
-      // Image entrance + exit
-      scrollTl.fromTo(
-        imageRef.current,
-        { scale: 1.12, y: '8vh', opacity: 0 },
-        { scale: 1, y: 0, opacity: 1, ease: 'none' },
-        0
-      );
-      scrollTl.to(
-        imageRef.current,
-        { scale: 1.06, x: '-10vw', opacity: 0.2, ease: 'power2.in' },
-        0.7
-      );
 
       // Headline entrance + exit
       scrollTl.fromTo(
@@ -156,21 +135,14 @@ const HeroSection = () => {
   return (
     <section
       ref={sectionRef}
-      className="section-pinned bg-paper flex items-center justify-center"
+      className="section-pinned bg-paper flex items-center justify-center mb-0 pb-0"
     >
       {/* Green framing panel */}
       <div
         ref={panelRef}
-        className="absolute left-[6vw] top-[10vh] w-[88vw] h-[80vh] bg-forest z-[1]"
+        className="absolute left-[6vw] top-[10vh] w-[88vw] h-[80vh] bg-forest z-[1] mb-0 pb-0"
       />
 
-      {/* Hero image */}
-      <img
-        ref={imageRef}
-        src="/hero_atrium.jpg"
-        alt="Modern architectural atrium"
-        className="absolute left-[10vw] top-[14vh] w-[80vw] h-[72vh] object-cover z-[2]"
-      />
 
       {/* Micro label */}
       <span

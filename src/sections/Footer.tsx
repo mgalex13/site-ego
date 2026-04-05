@@ -49,7 +49,7 @@ const Footer = () => {
           {/* Company info */}
           <div className="lg:col-span-2">
             <h3 className="font-display font-bold text-2xl text-forest mb-4">
-              EGO Architecture
+              ARCH EGO 
             </h3>
             <address className="not-italic text-sm text-foreground/70 leading-relaxed space-y-1">
               <p>Calea Moșilor 88</p>

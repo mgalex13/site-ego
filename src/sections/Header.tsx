@@ -45,7 +45,7 @@ const Header = () => {
             onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
             className="font-display font-bold text-lg tracking-tight text-forest hover:text-forest-light transition-colors"
           >
-            EGO
+            ARCH EGO
           </button>
 
           {/* Navigation */}
