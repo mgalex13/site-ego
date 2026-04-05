@@ -1,0 +1,24 @@
+{
+  "workbench.editorAssociations": {
+    "*.jpg": "photoEditor",
+    "*.jpeg": "photoEditor",
+    "*.png": "photoEditor",
+    "*.gif": "photoEditor",
+    "*.webp": "photoEditor",
+    "*.svg": "photoEditor"
+  },
+  "files.associations": {
+    "*.jpg": "image",
+    "*.jpeg": "image",
+    "*.png": "image",
+    "*.gif": "image",
+    "*.webp": "image",
+    "*.svg": "image"
+  },
+  "[image]": {
+    "editor.defaultFormatter": "Adobe.Photoshop"
+  },
+  "files.defaultLanguage": "image",
+  "workbench.preferredDarkColorTheme": "Default Dark",
+  "workbench.preferredLightColorTheme": "Default Light"
+}
