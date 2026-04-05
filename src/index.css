@@ -1,0 +1,135 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Montserrat:wght@400;500;600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 60 7% 95%;
+    --foreground: 0 0% 7%;
+    --card: 60 7% 95%;
+    --card-foreground: 0 0% 7%;
+    --popover: 60 7% 95%;
+    --popover-foreground: 0 0% 7%;
+    --primary: 120 28% 14%;
+    --primary-foreground: 60 7% 95%;
+    --secondary: 240 4.8% 95.9%;
+    --secondary-foreground: 240 5.9% 10%;
+    --muted: 240 4.8% 95.9%;
+    --muted-foreground: 0 0% 43%;
+    --accent: 120 28% 14%;
+    --accent-foreground: 60 7% 95%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 85%;
+    --input: 0 0% 85%;
+    --ring: 120 28% 14%;
+    --radius: 0px;
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  
+  html {
+    scroll-behavior: auto;
+  }
+  
+  body {
+    @apply bg-paper text-foreground font-body antialiased;
+    overflow-x: hidden;
+  }
+}
+
+@layer components {
+  .text-display {
+    @apply font-display font-bold tracking-tight uppercase;
+    letter-spacing: -0.02em;
+  }
+  
+  .text-micro {
+    @apply font-body font-medium text-xs uppercase tracking-widest;
+    letter-spacing: 0.08em;
+  }
+  
+  .green-panel {
+    @apply bg-forest;
+  }
+  
+  .grain-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 9999;
+    opacity: 0.04;
+    mix-blend-mode: multiply;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+  }
+  
+  .section-pinned {
+    @apply relative w-screen h-screen overflow-hidden;
+  }
+  
+  .nav-link {
+    @apply relative text-xs uppercase tracking-widest font-medium text-foreground/80 hover:text-forest transition-colors duration-300;
+  }
+  
+  .nav-link::after {
+    content: '';
+    @apply absolute -bottom-1 left-0 w-0 h-px bg-forest transition-all duration-300;
+  }
+  
+  .nav-link:hover::after {
+    @apply w-full;
+  }
+  
+  .cta-button {
+    @apply inline-flex items-center gap-2 text-xs uppercase tracking-widest font-medium text-forest hover:text-forest-light transition-colors duration-300;
+  }
+  
+  .form-input {
+    @apply w-full bg-transparent border-b border-white/30 py-3 text-sm text-white placeholder:text-white/50 focus:outline-none focus:border-white/80 transition-colors;
+  }
+  
+  .form-input-light {
+    @apply w-full bg-transparent border-b border-foreground/20 py-3 text-sm text-foreground placeholder:text-foreground/50 focus:outline-none focus:border-forest transition-colors;
+  }
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F4F4F2;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1A2E1A;
+  border-radius: 0;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #314730;
+}
+
+/* Selection styling */
+::selection {
+  background: #1A2E1A;
+  color: #F4F4F2;
+}
