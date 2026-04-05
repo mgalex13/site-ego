@@ -28,7 +28,7 @@ const projects = [
     category: 'DTAC - PTh / Spații Publice',
     year: '2024',
     description: 'Vila C, jud. Timiș',
-    image: '/project_c.jpg',
+    image: '/project_d.jpg',
   },
   {
     id: 4,
@@ -36,7 +36,7 @@ const projects = [
     category: 'PUG / Oraș',
     year: '2024',
     description: 'jud. Arad',
-    image: '/project_b_a.jpg',
+    image: '/project_e.jpg',
   },
   {
     id: 5,
@@ -44,7 +44,7 @@ const projects = [
     category: 'PUG / Comună',
     year: '2024',
     description: 'jud. Arad',
-    image: '/project_c.jpg',
+    image: '/project_f.jpg',
   },
 ];
 
