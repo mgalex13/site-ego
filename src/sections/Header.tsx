@@ -2,7 +2,8 @@ const Header = () => (
   <header className="site-header">
     <div className="site-header-inner">
       <a href="#home" className="wordmark" aria-label="EGO Architecture — Home">
-        <strong>EGO</strong><span>ARCHITECTURE</span>
+        <img src="/arc-ego.svg" alt="" width="58" height="38" />
+        <span>EGO Architecture</span>
       </a>
       <nav aria-label="Main navigation">
         <a href="#work">Work</a>

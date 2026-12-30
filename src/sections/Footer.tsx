@@ -2,7 +2,7 @@ const Footer = () => (
   <footer className="site-footer">
     <div className="site-container footer-inner">
       <div>
-        <a href="#home" className="wordmark"><strong>EGO</strong><span>ARCHITECTURE</span></a>
+        <a href="#home" className="wordmark"><img src="/arc-ego.svg" alt="" width="58" height="38" /><span>EGO Architecture</span></a>
         <p>© {new Date().getFullYear()} EGO Architecture SRL</p>
       </div>
       <div className="footer-legal">
